@@ -6,10 +6,10 @@
 
 | 目录 | 主题 | 文件数 |
 |---|---|---|
-| [`01_C_Programming`](./01_C_Programming/) | C 语言：基础语法、分支、循环、数组、字符串、函数、指针与结构体 | 66 |
+| [`01_C_Programming`](./01_C_Programming/) | C 语言：基础语法、分支、循环、数组、字符串、函数 | 51 |
 | [`02_Java_Programming`](./02_Java_Programming/) | Java：输入输出、格式化输出、分支与文件写入 | 1 |
 | [`03_Web_Frontend`](./03_Web_Frontend/) | HTML / CSS / JavaScript 实验与静态站点项目 | 37 |
-| [`04_Database_MySQL`](./04_Database_MySQL/) | MySQL：建库建表、增删改、查询统计、用户权限 | 5 |
+| [`04_Database_MySQL`](./04_Database_MySQL/) | MySQL：建库建表、增删改、查询统计、用户权限 | 4 |
 | [`05_Operating_System`](./05_Operating_System/) | 进程创建与线程同步（Windows API） | 4 |
 | [`06_Python_Flask_Project`](./06_Python_Flask_Project/) | Flask 个人记账本：完整的前后端项目 | 16 |
 
