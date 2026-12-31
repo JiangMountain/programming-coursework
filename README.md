@@ -12,7 +12,7 @@
 | [`04_Database_MySQL`](./04_Database_MySQL/) | MySQL：建库建表、增删改查、外键、事务与索引、用户权限 | 7 |
 | [`05_Operating_System`](./05_Operating_System/) | 进程创建与线程同步（Windows API） | 4 |
 | [`06_Python_Flask_Project`](./06_Python_Flask_Project/) | Flask 个人记账本：完整的前后端项目 | 16 |
-| [`07_Python_Practice`](./07_Python_Practice/) | Python 练习：基础语法、数据结构、函数与模块、练习题、小项目 | 33 |
+| [`07_Python_Practice`](./07_Python_Practice/) | Python 练习：基础语法、数据结构、函数与模块、练习题、小项目 | 27 |
 | [`08_Vue_Practice`](./08_Vue_Practice/) | Vue 3 + Vite 待办应用 | 8 |
 
 ## 重点看这三个
