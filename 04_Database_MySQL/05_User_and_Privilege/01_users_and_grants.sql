@@ -1,0 +1,8 @@
+CREATE USER '990001_zs'@'%' IDENTIFIED BY '123456';
+CREATE USER 'admin'@'localhost' IDENTIFIED BY '654321';
+CREATE USER 'student'@'%' IDENTIFIED BY 's1234';
+CREATE USER 'teacher'@'%' IDENTIFIED BY 't1234';
+
+RENAME USER 'admin'@'localhost' TO 'admin123'@'%';
+
+ALTER USER 'admin123'@'%' IDENTIFIED BY 'admin123';

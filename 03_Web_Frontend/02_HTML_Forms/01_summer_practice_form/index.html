@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: #e8f4fc;
+            font-family: "Microsoft YaHei", sans-serif;
+            color: #333;
+        }
+        .box {
+            background: #ffffff;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            width: 600px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+        .item {
+            margin-bottom: 15px;
+        }
+        input[type="text"], 
+        input[type="date"], 
+        select, 
+        textarea {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+        }
+        input[type="text"]:focus, 
+        input[type="date"]:focus, 
+        select:focus, 
+        textarea:focus {
+            border-color: #3498db;
+        }
+        .btn {
+            margin-top: 30px;
+            text-align: center;
+        }
+        input[type="submit"], input[type="reset"] {
+            cursor: pointer;
+            padding: 8px 20px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 4px;
+            color: #fff;
+            font-size: 14px;
+        }
+        input[type="submit"] {
+            background-color: #3498db;
+        }
+        input[type="reset"] {
+            background-color: #95a5a6;
+        }
+        input[type="submit"]:hover {
+            background-color: #2980b9;
+        }
+        input[type="reset"]:hover {
+            background-color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>大学生暑期社会实践</h2>
+        <form action="#" method="post">
+            <div class="item">
+                年级：
+                <select name="grade">
+                    <option value="大一">大一</option>
+                    <option value="大二">大二</option>
+                    <option value="大三">大三</option>
+                    <option value="大四">大四</option>
+                </select>
+            </div>
+
+            <div class="item">
+                专业类别：
+                <select name="majorType">
+                    <option value="文学类">文学类</option>
+                    <option value="工学类">工学类</option>
+                    <option value="经管类">经管类</option>
+                    <option value="法学类">法学类</option>                    
+                </select>
+            </div>
+
+            <div class="item">
+                性别：
+                <input type="radio" name="gender" value="男" checked>男
+                <input type="radio" name="gender" value="女" >女
+            </div>
+
+            <div class="item">
+                实践开始日期：
+                <input type="date" name="startDate">
+            </div>
+
+            <div class="item">
+                实践总天数：
+                <input type="text" name="totalday">                
+            </div>
+
+            <div class="item">
+                实践类型：
+                <input type="checkbox" name="practiceType" value="社会调研">社会调研
+                <input type="checkbox" name="practiceType" value="志愿服务">志愿服务
+                <input type="checkbox" name="practiceType" value="专业实习">专业实习
+            </div>
+            <div class="item">
+                存在问题：
+                <input type="checkbox" name="problem" value="交通不便">交通不便
+                <input type="checkbox" name="problem" value="时间冲突">时间冲突
+                <input type="checkbox" name="problem" value="缺乏经验">缺乏经验
+            </div>
+
+            <div class="item">
+                补充说明：
+                <input type="text" name="extraInfo" placeholder="请在此处输入您的想法...">
+            </div>
+
+            <div class="item">
+                实践报告或照片：
+                <input type="file" name="practiceFile">
+            </div>
+
+            <div class="item">
+                建议：<br>
+                <textarea name="suggestion" rows="4" cols="50"></textarea>
+            </div>
+
+            <div class="btn">
+                <input type="submit" value="提交">
+                <input type="reset" value="重置">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

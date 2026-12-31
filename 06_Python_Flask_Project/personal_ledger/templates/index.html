@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+{% block title %}记账明细 · 个人记账本{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>记账明细</h1>
+    <p class="page-sub">记录每一笔收入与支出，支持按日期、类别、类型筛选，结果可导出为 CSV。</p>
+  </div>
+  <a class="btn btn-secondary" href="{{ url_for('stats_page') }}">查看统计与预算</a>
+</div>
+
+<!-- 本月概览 -->
+<section class="overview" aria-label="本月概览">
+  <div class="stat-card">
+    <span class="stat-label">本月支出 · <span id="ovMonthLabel">--</span></span>
+    <span class="stat-value is-expense" id="ovExpense">¥0.00</span>
+    <span class="stat-hint">已记录的支出合计</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-label">本月收入</span>
+    <span class="stat-value is-income" id="ovIncome">¥0.00</span>
+    <span class="stat-hint">已记录的收入合计</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-label">本月结余</span>
+    <span class="stat-value" id="ovBalance">¥0.00</span>
+    <span class="stat-hint">收入 − 支出</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-label">月度预算</span>
+    <span class="stat-value" id="ovBudget">--</span>
+    <span class="stat-hint">在“统计与预算”页修改</span>
+  </div>
+</section>
+
+<!-- 记一笔 -->
+<section class="card add-card">
+  <div class="card-head">
+    <div>
+      <h2>记一笔</h2>
+      <p class="card-sub">带 <span class="req">*</span> 为必填项，日期格式 YYYY-MM-DD</p>
+    </div>
+  </div>
+  <form id="addForm" class="add-form" novalidate autocomplete="off">
+    <div class="field">
+      <span class="field-label">类型 <span class="req">*</span></span>
+      <div class="segmented" id="addTypeSeg" data-value="支出">
+        <button type="button" class="seg-btn is-active" data-value="支出">支出</button>
+        <button type="button" class="seg-btn" data-value="收入">收入</button>
+        <input type="hidden" id="addType" name="type" value="支出">
+      </div>
+    </div>
+    <div class="field">
+      <label class="field-label" for="addDate">日期 <span class="req">*</span></label>
+      <input class="input" type="date" id="addDate" name="date" required>
+    </div>
+    <div class="field">
+      <label class="field-label" for="addCategory">类别 <span class="req">*</span></label>
+      <select class="input" id="addCategory" name="category" required></select>
+    </div>
+    <div class="field">
+      <label class="field-label" for="addAmount">金额（元）<span class="req">*</span></label>
+      <input class="input" type="number" id="addAmount" name="amount" min="0.01" step="0.01"
+             inputmode="decimal" placeholder="0.00" required>
+    </div>
+    <div class="field field-note">
+      <label class="field-label" for="addNote">备注</label>
+      <input class="input" type="text" id="addNote" name="note" maxlength="50" placeholder="选填，最多 50 字">
+    </div>
+    <div class="field field-actions">
+      <button type="submit" class="btn btn-primary" id="addSubmit">记一笔</button>
+      <button type="button" class="btn btn-ghost" id="addReset">清空</button>
+    </div>
+  </form>
+</section>
+
+<!-- 记录列表 -->
+<section class="card list-card">
+  <div class="card-head">
+    <div>
+      <h2>收支记录</h2>
+      <p class="card-sub" id="listSub">共 0 条</p>
+    </div>
+    <div class="head-actions">
+      <button type="button" class="btn btn-secondary" id="btnExport">导出 CSV</button>
+    </div>
+  </div>
+
+  <div class="filters" aria-label="筛选条件">
+    <div class="field">
+      <label class="field-label" for="fStart">开始日期</label>
+      <input class="input" type="date" id="fStart">
+    </div>
+    <div class="field">
+      <label class="field-label" for="fEnd">结束日期</label>
+      <input class="input" type="date" id="fEnd">
+    </div>
+    <div class="field">
+      <label class="field-label" for="fCategory">类别</label>
+      <select class="input" id="fCategory"><option value="">全部类别</option></select>
+    </div>
+    <div class="field">
+      <label class="field-label" for="fType">收支类型</label>
+      <select class="input" id="fType">
+        <option value="">全部类型</option>
+        <option value="收入">收入</option>
+        <option value="支出">支出</option>
+      </select>
+    </div>
+    <div class="field field-filter-actions">
+      <button type="button" class="btn btn-primary" id="btnFilter">查询</button>
+      <button type="button" class="btn btn-ghost" id="btnReset">重置</button>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th class="col-id">序号</th>
+          <th>日期</th>
+          <th>类别</th>
+          <th>类型</th>
+          <th class="num">金额（元）</th>
+          <th>备注</th>
+          <th class="ops">操作</th>
+        </tr>
+      </thead>
+      <tbody id="recordBody"></tbody>
+    </table>
+  </div>
+
+  <div class="table-foot">
+    <div class="filter-summary" id="filterSummary"></div>
+    <div class="pager" id="pager"></div>
+  </div>
+</section>
+
+<!-- 修改记录弹窗 -->
+<div class="modal-mask" id="editMask" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+    <div class="modal-head">
+      <h3 id="editTitle">修改记录</h3>
+      <button type="button" class="icon-btn" data-close="editMask" aria-label="关闭">×</button>
+    </div>
+    <form id="editForm" novalidate autocomplete="off">
+      <div class="modal-body">
+        <input type="hidden" id="editId">
+        <div class="form-grid">
+          <div class="field">
+            <span class="field-label">类型 <span class="req">*</span></span>
+            <div class="segmented" id="editTypeSeg" data-value="支出">
+              <button type="button" class="seg-btn is-active" data-value="支出">支出</button>
+              <button type="button" class="seg-btn" data-value="收入">收入</button>
+              <input type="hidden" id="editType" value="支出">
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="editDate">日期 <span class="req">*</span></label>
+            <input class="input" type="date" id="editDate" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="editCategory">类别 <span class="req">*</span></label>
+            <select class="input" id="editCategory" required></select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="editAmount">金额（元）<span class="req">*</span></label>
+            <input class="input" type="number" id="editAmount" min="0.01" step="0.01" inputmode="decimal" required>
+          </div>
+          <div class="field field-full">
+            <label class="field-label" for="editNote">备注</label>
+            <input class="input" type="text" id="editNote" maxlength="50" placeholder="选填，最多 50 字">
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-ghost" data-close="editMask">取消</button>
+        <button type="submit" class="btn btn-primary" id="editSubmit">保存修改</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 删除确认弹窗 -->
+<div class="modal-mask" id="confirmMask" hidden>
+  <div class="modal modal-sm" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-head">
+      <h3 id="confirmTitle">删除记录</h3>
+      <button type="button" class="icon-btn" data-close="confirmMask" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body">
+      <p class="confirm-text" id="confirmText">确定要删除这条记录吗？删除后无法恢复。</p>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn btn-ghost" data-close="confirmMask">取消</button>
+      <button type="button" class="btn btn-danger" id="confirmDelete">确认删除</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

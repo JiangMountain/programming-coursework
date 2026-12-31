@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>景点 · 鹭岛漫游</title>
+  <meta name="description" content="厦门景点推荐：鼓浪屿、南普陀寺、环岛路、曾厝垵、厦门大学、鹭江夜景，附门票、交通和建议游玩时间。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="pad header-inner">
+      <a class="logo" href="index.html">鹭岛<sup>®</sup></a>
+      <div class="header-meta"><span id="navTime">--:--:--</span> 厦门 · 福建</div>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">首页</a></li>
+          <li class="has-sub">
+            <a class="active" href="attractions.html">景点</a>
+            <ul class="submenu">
+              <li><a href="#gulangyu">鼓浪屿</a></li>
+              <li><a href="#nanputuo">南普陀寺</a></li>
+              <li><a href="#huandao">环岛路</a></li>
+              <li><a href="#zengcuoan">曾厝垵</a></li>
+              <li><a href="#xmu">厦门大学</a></li>
+            </ul>
+          </li>
+          <li><a href="food.html">美食</a></li>
+          <li><a href="guide.html">攻略</a></li>
+        </ul>
+      </nav>
+      <div class="header-end">
+        <a class="header-cta" href="guide.html#leave-message">留言咨询</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">菜单</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 页头 -->
+    <section class="page-hero" data-nav="dark" style="background-image:url('images/nanputuo.jpg')">
+      <div class="pad label-row">
+        <span>景点</span>
+        <span>02 / 04</span>
+      </div>
+      <div class="pad">
+        <h1>值得跑一趟的<br>六个地方。</h1>
+        <p class="page-hero-lead">鼓浪屿、环岛路、南普陀、厦大、曾厝垵，再加上演武大桥的夜景。每个都写了门票、交通和大概要逛多久。</p>
+      </div>
+    </section>
+
+    <!-- 景点列表 + 我的行程 -->
+    <section class="section" data-nav="light">
+      <div class="pad">
+        <div class="label-row">
+          <span>全部景点</span>
+          <span>06 个地方 · 点“加入行程”会存在浏览器里</span>
+        </div>
+        <div class="filter-bar" id="spotFilter">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="海岛">海岛</button>
+          <button class="filter-btn" data-filter="人文">人文</button>
+          <button class="filter-btn" data-filter="自然">自然</button>
+          <button class="filter-btn" data-filter="夜景">夜景</button>
+        </div>
+
+        <div class="attractions-layout">
+          <div class="spot-list" id="spotList">
+
+            <article class="spot-card" id="gulangyu" data-cat="海岛">
+              <figure class="spot-media">
+                <img src="images/gulangyu.jpg" alt="从高处俯瞰鼓浪屿的红瓦老别墅和鹭江对岸的城市">
+              </figure>
+              <div class="spot-head">
+                <span class="no">01</span>
+                <h3>鼓浪屿</h3>
+                <span class="cat">海岛</span>
+              </div>
+              <p>从东渡邮轮中心坐船，二十分钟到三丘田码头。岛上没有车，全靠走。龙头路人多，往复兴路、福建路拐进去就安静了，老别墅门口经常只有一只猫。日光岩和菽庄花园要单独买票，联票 ¥90。</p>
+              <ul class="spot-meta">
+                <li><b>¥35 起</b>往返船票</li>
+                <li><b>4–5 小时</b>建议时长</li>
+                <li><b>三丘田</b>常用码头</li>
+              </ul>
+              <button class="add-btn" data-id="gulangyu" data-name="鼓浪屿">＋ 加入行程</button>
+            </article>
+
+            <article class="spot-card" id="nanputuo" data-cat="人文">
+              <figure class="spot-media">
+                <img src="images/nanputuo.jpg" alt="南普陀寺大悲殿，红柱飞檐，台阶上有游客">
+              </figure>
+              <div class="spot-head">
+                <span class="no">02</span>
+                <h3>南普陀寺</h3>
+                <span class="cat">人文</span>
+              </div>
+              <p>厦门香火最旺的寺庙，不用买门票，进门可以领一支香。大悲殿的屋檐是闽南特有的燕尾脊，后山五老峰爬上去能看见厦大和一片海。出口处有卖素饼，绿豆馅的最好吃。</p>
+              <ul class="spot-meta">
+                <li><b>免费</b>门票</li>
+                <li><b>1.5 小时</b>建议时长</li>
+                <li><b>厦大站</b>公交站</li>
+              </ul>
+              <button class="add-btn" data-id="nanputuo" data-name="南普陀寺">＋ 加入行程</button>
+            </article>
+
+            <article class="spot-card" id="huandao" data-cat="自然">
+              <figure class="spot-media">
+                <img src="images/huandao.jpg" alt="环岛路红色骑行道，旁边是沙滩和大海">
+              </figure>
+              <div class="spot-head">
+                <span class="no">03</span>
+                <h3>环岛路</h3>
+                <span class="cat">自然</span>
+              </div>
+              <p>全长 31 公里，最精华的是演武大桥到黄厝这一段。扫一辆共享单车就能骑，红色骑行道很宽，和机动车道隔开。曾厝垵、音乐广场、黄厝沙滩都在沿线，可以走走停停。</p>
+              <ul class="spot-meta">
+                <li><b>免费</b>门票</li>
+                <li><b>2–3 小时</b>建议时长</li>
+                <li><b>骑行</b>推荐方式</li>
+              </ul>
+              <button class="add-btn" data-id="huandao" data-name="环岛路">＋ 加入行程</button>
+            </article>
+
+            <article class="spot-card" id="zengcuoan" data-cat="人文">
+              <figure class="spot-media">
+                <img src="images/zengcuoan.jpg" alt="曾厝垵村口的石牌坊和村内街景">
+              </figure>
+              <div class="spot-head">
+                <span class="no">04</span>
+                <h3>曾厝垵</h3>
+                <span class="cat">人文</span>
+              </div>
+              <p>以前是个渔村，现在整条街都是小吃和民宿。商业化是重了点，但傍晚从村口走到海边只要十分钟，沙滩上人比白城少。住在这里的话，第二天早起看日出很方便。</p>
+              <ul class="spot-meta">
+                <li><b>免费</b>门票</li>
+                <li><b>2 小时</b>建议时长</li>
+                <li><b>曾厝垵站</b>公交站</li>
+              </ul>
+              <button class="add-btn" data-id="zengcuoan" data-name="曾厝垵">＋ 加入行程</button>
+            </article>
+
+            <article class="spot-card" id="xmu" data-cat="人文">
+              <figure class="spot-media">
+                <img src="images/xmu.jpg" alt="厦门大学建南大礼堂与芙蓉湖，湖里有一只黑天鹅">
+              </figure>
+              <div class="spot-head">
+                <span class="no">05</span>
+                <h3>厦门大学</h3>
+                <span class="cat">人文</span>
+              </div>
+              <p>1921 年陈嘉庚先生创办，建南大礼堂、上弦场、芙蓉隧道都是常去的地方。芙蓉隧道的涂鸦隔几年会重画，每次去都不一样。进校要提前预约，记得带身份证。</p>
+              <ul class="spot-meta">
+                <li><b>免费预约</b>门票</li>
+                <li><b>2 小时</b>建议时长</li>
+                <li><b>地铁 1 号线</b>交通</li>
+              </ul>
+              <button class="add-btn" data-id="xmu" data-name="厦门大学">＋ 加入行程</button>
+            </article>
+
+            <article class="spot-card" id="night" data-cat="夜景">
+              <figure class="spot-media">
+                <img src="images/night.jpg" alt="夜晚亮灯的厦门双子塔和鹭江海面">
+              </figure>
+              <div class="spot-head">
+                <span class="no">06</span>
+                <h3>鹭江夜景</h3>
+                <span class="cat">夜景</span>
+              </div>
+              <p>双子塔是厦门现在的天际线，亮灯以后从演武大桥观景台看过去最完整。海风比白天大，夏天晚上也很凉快。看完可以顺路去沙坡尾吃宵夜，那边晚上很热闹。</p>
+              <ul class="spot-meta">
+                <li><b>免费</b>门票</li>
+                <li><b>1 小时</b>建议时长</li>
+                <li><b>演武大桥</b>观景位置</li>
+              </ul>
+              <button class="add-btn" data-id="night" data-name="鹭江夜景">＋ 加入行程</button>
+            </article>
+
+          </div>
+
+          <aside class="itinerary">
+            <div class="itinerary-head">
+              <h3>我的行程</h3>
+              <span class="itinerary-count" id="itineraryCount">0</span>
+            </div>
+            <p class="hint">点左边的“加入行程”，会自动存在浏览器里，关掉页面再打开也还在。</p>
+            <ul class="itinerary-list" id="itineraryList">
+              <li class="empty">还没有添加景点。</li>
+            </ul>
+            <div class="itinerary-foot">
+              <a class="arrow-link" href="guide.html#leave-message"><span>按这个行程去留言</span><span>→</span></a>
+              <button class="text-btn" id="clearItinerary">清空行程</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 推荐路线 -->
+    <section class="routes band-dark" data-nav="dark">
+      <div class="pad">
+        <div class="label-row">
+          <span>推荐路线</span>
+          <span>两天一夜 · 不用赶</span>
+        </div>
+        <div class="route-grid">
+          <div class="route">
+            <h3>路线一 · 经典一日</h3>
+            <p class="route-meta">适合第一次来、只有一天时间 · 步行 + 地铁 + 轮渡</p>
+            <ol>
+              <li><span class="t">08:30</span><div><b>八市吃早餐</b><p>沙茶面或面线糊，顺便逛逛菜市场。</p></div></li>
+              <li><span class="t">10:00</span><div><b>上鼓浪屿</b><p>日光岩、菽庄花园，中午在龙头路随便吃点。</p></div></li>
+              <li><span class="t">16:30</span><div><b>回岛内去南普陀</b><p>傍晚人少，光线也柔和。</p></div></li>
+              <li><span class="t">18:30</span><div><b>晚饭吃姜母鸭</b><p>厦大附近的小店比景区便宜。</p></div></li>
+              <li><span class="t">20:00</span><div><b>演武大桥看夜景</b><p>双子塔亮灯，结束一天的行程。</p></div></li>
+            </ol>
+          </div>
+
+          <div class="route">
+            <h3>路线二 · 慢游两日</h3>
+            <p class="route-meta">住在曾厝垵 · 适合周末和假期</p>
+            <ol>
+              <li><span class="t">D1 上午</span><div><b>环岛路骑行</b><p>演武大桥—音乐广场—黄厝沙滩。</p></div></li>
+              <li><span class="t">D1 下午</span><div><b>曾厝垵逛吃</b><p>走到海边等日落。</p></div></li>
+              <li><span class="t">D2 上午</span><div><b>厦大 + 南普陀</b><p>厦大提前预约，两个地方挨着。</p></div></li>
+              <li><span class="t">D2 下午</span><div><b>鼓浪屿</b><p>船票提前买，下午上岛人少一些。</p></div></li>
+              <li><span class="t">D2 晚上</span><div><b>中山路</b><p>骑楼底下走一圈，买馅饼当伴手礼。</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" data-nav="light">
+    <div class="pad">
+      <div class="footer-top">
+        <div class="footer-info">
+          <p>一个关于厦门景点和本地小吃的个人小站。内容来自几次实地旅行和平时记的笔记，图片来自公开旅游网站。</p>
+        </div>
+        <div class="footer-cta">
+          <h3>说说你的厦门计划</h3>
+          <a class="arrow-link" href="guide.html#leave-message"><span>去留言页填写</span><span>→</span></a>
+        </div>
+        <div class="footer-loc">厦门 · 福建</div>
+      </div>
+      <div class="footer-mark">
+        <div class="wordmark" aria-hidden="true">鹭岛</div>
+        <div class="footer-mark-side">
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="attractions.html">景点</a></li>
+            <li><a href="food.html">美食</a></li>
+            <li><a href="guide.html">攻略</a></li>
+          </ul>
+          <p>© 2027 鹭岛漫游</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 鹭岛漫游 · 仅作学习交流</span>
+        <span>HTML + CSS + JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

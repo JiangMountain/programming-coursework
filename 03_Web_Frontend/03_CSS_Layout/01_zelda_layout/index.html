@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>实验四：页面布局 - 塞尔达传说</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="container">
+        <!-- 第一行：头部 -->
+        <div id="header">
+            <h2>塞尔达传说：王国之泪科普网</h2>
+            <!-- 导航菜单 -->
+            <ul class="nav">
+                <li><a href="#">首页</a></li>
+                <li>
+                    <a href="#">核心角色</a>
+                    <!-- 下拉菜单 -->
+                    <ul class="sub">
+                        <li><a href="#">林克</a></li>
+                        <li><a href="#">塞尔达</a></li>
+                        <li><a href="#">盖侬多夫</a></li>
+                        <li><a href="#">劳鲁</a></li>
+                        <li><a href="#">普尔亚</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">关于我们</a></li>
+            </ul>
+        </div>
+
+        <!-- 第二行：主体三列 -->
+        <div id="main">
+            <div id="left">
+                <h3>栏目导航</h3>
+                <p>人物简介</p>
+                <p>世界观背景</p>
+                <p>旷野之息联动</p>
+            </div>
+            
+            <div id="center">
+                <!-- 图文混排：这里换成了你本地文件夹的图片 images.jpg -->
+                <h2>人物简介：林克</h2>
+                <div class="article">
+                    <img src="images.jpg" alt="林克">
+                    <p>林克是《塞尔达传说》系列的主角。塞尔达传说是世界上最好玩的游戏。在《王国之泪》中，他右臂装备了神秘的左纳乌之力，为了寻找失踪的塞尔达公主、对抗苏醒的魔王盖侬多夫，再次踏上了拯救海拉鲁大陆的艰难旅程。</p>
+                </div>
+            </div>
+            
+            <div id="right">
+                <h3>推荐阅读</h3>
+                <p>左纳乌科技全解</p>
+                <p>海拉鲁地图全收集</p>
+            </div>
+        </div>
+
+        <!-- 第三行：底部 -->
+        <div id="footer">版权所有 &copy; 塞尔达传说非官方科普网</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>多功能网页数字时钟</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        div {
+            background-color: #f0f0f0;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 5px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #clockDiv {
+            color: blue;
+            font-size: 22px;
+        }
+
+        #countDiv {
+            color: red;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h2>多功能网页数字时钟</h2>
+
+    <h3>实时数字时钟区</h3>
+    <div id="clockDiv"></div>
+    <button onclick="startClock()">开始时钟</button>
+    <button onclick="stopClock()">暂停时钟</button>
+
+    <div id="recordDiv"></div>
+
+    <h3>新年倒计时区域</h3>
+    <div id="countDiv"></div>
+    <button onclick="showCount()">启动倒计时</button>
+
+    <h3>浏览器设备信息展示区</h3>
+    <div id="bomDiv"></div>
+    <button onclick="showBom()">查看浏览器与屏幕信息</button>
+
+    <p>&copy; 版权所有</p>
+
+    <script>
+        var clockTimer = null;
+        var timerCount = null;
+
+        function addZero(num) {
+            return num < 10 ? "0" + num : num;
+        }
+
+        function getNowTime() {
+            var now = new Date();
+
+            var year = now.getFullYear();
+            var month = addZero(now.getMonth() + 1);
+            var day = addZero(now.getDate());
+
+            var weekArr = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
+            var week = weekArr[now.getDay()];
+
+            var hour = addZero(now.getHours());
+            var minute = addZero(now.getMinutes());
+            var second = addZero(now.getSeconds());
+
+            var time = year + "年" + month + "月" + day + "日 "
+                     + week + " " + hour + ":" + minute + ":" + second;
+
+            document.getElementById("clockDiv").innerHTML = time;
+        }
+
+        function startClock() {
+            if (clockTimer !== null) {
+                return;
+            }
+
+            getNowTime();
+            clockTimer = setInterval(getNowTime, 1000);
+
+            var p = document.createElement("p");
+            p.innerHTML = "时钟启动时间：" + new Date().toLocaleTimeString();
+            document.getElementById("recordDiv").appendChild(p);
+        }
+
+        function stopClock() {
+            clearInterval(clockTimer);
+            clockTimer = null;
+        }
+
+        function showCount() {
+            if (timerCount !== null) {
+                return;
+            }
+
+            function countDown() {
+                var now = new Date();
+                var target = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
+                var diff = target - now;
+
+                if (diff <= 0) {
+                    clearInterval(timerCount);
+                    timerCount = null;
+                    document.getElementById("countDiv").innerHTML = "新年到来！";
+                    alert("新年到来！");
+                    return;
+                }
+
+                var day = Math.floor(diff / (1000 * 60 * 60 * 24));
+                var hour = Math.floor(diff / (1000 * 60 * 60) % 24);
+                var minute = Math.floor(diff / (1000 * 60) % 60);
+                var second = Math.floor(diff / 1000 % 60);
+
+                var time = "距离元旦：" + day + "天 "
+                         + addZero(hour) + "时 "
+                         + addZero(minute) + "分 "
+                         + addZero(second) + "秒";
+
+                document.getElementById("countDiv").innerHTML = time;
+            }
+
+            countDown();
+            timerCount = setInterval(countDown, 1000);
+        }
+
+        function showBom() {
+            var info = "浏览器名称：" + navigator.appName + "<br>";
+            info += "浏览器版本：" + navigator.appVersion + "<br>";
+            info += "浏览器信息：" + navigator.userAgent + "<br>";
+            info += "屏幕总宽：" + screen.width + "，总高：" + screen.height + "<br>";
+            info += "可用宽：" + screen.availWidth + "，可用高：" + screen.availHeight;
+
+            document.getElementById("bomDiv").innerHTML = info;
+        }
+    </script>
+</body>
+</html>

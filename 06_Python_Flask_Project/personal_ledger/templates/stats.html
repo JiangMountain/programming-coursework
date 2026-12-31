@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}统计与预算 · 个人记账本{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>统计与预算</h1>
+    <p class="page-sub">按月统计收入、支出、结余，查看支出类别占比与近 6 个月收支趋势，设置月度预算并接收超支提醒。</p>
+  </div>
+  <a class="btn btn-secondary" href="{{ url_for('index_page') }}">返回记账明细</a>
+</div>
+
+<!-- 月份与预算设置 -->
+<section class="card control-card">
+  <div class="control-group">
+    <label class="field-label" for="monthPicker">统计月份</label>
+    <input class="input" type="month" id="monthPicker" min="2000-01" max="2100-12">
+  </div>
+  <div class="control-divider" aria-hidden="true"></div>
+  <form class="control-group budget-form" id="budgetForm" novalidate autocomplete="off">
+    <label class="field-label" for="budgetInput">月度预算（元）</label>
+    <input class="input" type="number" id="budgetInput" min="1" step="0.01" inputmode="decimal" placeholder="如 1800">
+    <button type="submit" class="btn btn-primary" id="budgetSubmit">保存预算</button>
+    <span class="control-hint">预算对所有月份生效</span>
+  </form>
+</section>
+
+<!-- 超支提醒 -->
+<div class="banner banner-danger" id="overBanner" hidden>
+  <span class="banner-icon">!</span>
+  <span id="overBannerText"></span>
+</div>
+<div class="banner banner-warn" id="warnBanner" hidden>
+  <span class="banner-icon">!</span>
+  <span id="warnBannerText"></span>
+</div>
+
+<!-- 月度统计卡片 -->
+<section class="overview" aria-label="月度统计">
+  <div class="stat-card">
+    <span class="stat-label">本月收入</span>
+    <span class="stat-value is-income" id="statIncome">¥0.00</span>
+    <span class="stat-hint" id="statCount">共 0 笔记录</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-label">本月支出</span>
+    <span class="stat-value is-expense" id="statExpense">¥0.00</span>
+    <span class="stat-hint">含全部支出类别</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-label">本月结余</span>
+    <span class="stat-value" id="statBalance">¥0.00</span>
+    <span class="stat-hint">收入 − 支出</span>
+  </div>
+  <div class="stat-card stat-card-budget">
+    <span class="stat-label">月度预算</span>
+    <span class="stat-value" id="statBudget">¥0.00</span>
+    <div class="progress" aria-hidden="true"><div class="progress-bar" id="budgetBar"></div></div>
+    <span class="stat-hint" id="budgetHint">--</span>
+  </div>
+</section>
+
+<!-- 图表 -->
+<section class="chart-grid">
+  <div class="card chart-card">
+    <div class="card-head">
+      <div>
+        <h2>近 6 个月收支趋势</h2>
+        <p class="card-sub">按月对比收入与支出金额（元）</p>
+      </div>
+    </div>
+    <div class="chart-box">
+      <canvas id="trendChart" aria-label="近 6 个月收支趋势柱状图"></canvas>
+    </div>
+  </div>
+  <div class="card chart-card">
+    <div class="card-head">
+      <div>
+        <h2>本月支出分类占比</h2>
+        <p class="card-sub" id="catChartSub">各支出类别的金额占比</p>
+      </div>
+    </div>
+    <div class="chart-box chart-box-doughnut">
+      <canvas id="categoryChart" aria-label="本月支出分类占比环形图"></canvas>
+      <div class="chart-empty" id="catEmpty" hidden>本月暂无支出记录</div>
+    </div>
+  </div>
+</section>
+
+<!-- 类别汇总 -->
+<section class="card cat-card">
+  <div class="card-head">
+    <div>
+      <h2>本月支出类别汇总</h2>
+      <p class="card-sub">按金额从高到低排序，展示金额与占比</p>
+    </div>
+  </div>
+  <div id="catList" class="cat-list"></div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/stats.js') }}"></script>
+{% endblock %}

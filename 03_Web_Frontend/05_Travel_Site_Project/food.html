@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>美食 · 鹭岛漫游</title>
+  <meta name="description" content="厦门美食推荐：沙茶面、海蛎煎、土笋冻、姜母鸭、花生汤、烧肉粽，附价格、口味和本地吃法。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="pad header-inner">
+      <a class="logo" href="index.html">鹭岛<sup>®</sup></a>
+      <div class="header-meta"><span id="navTime">--:--:--</span> 厦门 · 福建</div>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">首页</a></li>
+          <li class="has-sub">
+            <a href="attractions.html">景点</a>
+            <ul class="submenu">
+              <li><a href="attractions.html#gulangyu">鼓浪屿</a></li>
+              <li><a href="attractions.html#nanputuo">南普陀寺</a></li>
+              <li><a href="attractions.html#huandao">环岛路</a></li>
+              <li><a href="attractions.html#zengcuoan">曾厝垵</a></li>
+              <li><a href="attractions.html#xmu">厦门大学</a></li>
+            </ul>
+          </li>
+          <li><a class="active" href="food.html">美食</a></li>
+          <li><a href="guide.html">攻略</a></li>
+        </ul>
+      </nav>
+      <div class="header-end">
+        <a class="header-cta" href="guide.html#leave-message">留言咨询</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">菜单</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero" data-nav="dark" style="background-image:url('images/shacha.jpg')">
+      <div class="pad label-row">
+        <span>美食</span>
+        <span>03 / 04</span>
+      </div>
+      <div class="pad">
+        <h1>六样本地味道。</h1>
+        <p class="page-hero-lead">面、小吃、硬菜、甜汤各挑了几样。价格按街边店和八市摊位估的，景区里会贵一些。</p>
+      </div>
+    </section>
+
+    <section class="section" data-nav="light">
+      <div class="pad">
+        <div class="label-row">
+          <span>全部美食</span>
+          <span>06 样 · 按分类看</span>
+        </div>
+        <div class="filter-bar" id="foodFilter">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="面食">面食</button>
+          <button class="filter-btn" data-filter="小吃">小吃</button>
+          <button class="filter-btn" data-filter="硬菜">硬菜</button>
+          <button class="filter-btn" data-filter="甜汤">甜汤</button>
+        </div>
+
+        <div class="food-grid" id="foodList">
+
+          <article class="food-card" data-cat="面食">
+            <figure class="food-media">
+              <img src="images/shacha.jpg" alt="一碗加了虾和花蛤的沙茶面">
+            </figure>
+            <div class="food-head">
+              <span class="no">01</span>
+              <h3>沙茶面</h3>
+              <span class="food-price">¥15–30</span>
+            </div>
+            <div class="food-tags"><span>微辣</span><span>浓香</span><span>花生汤底</span></div>
+            <p>沙茶酱加花生、虾米熬的汤底，颜色偏橙，喝起来先是甜，尾巴上有一点辣。面条一般是碱水面，配料在冰柜前自己指，虾、鱿鱼、豆腐泡、鸭血、猪肝都常见。八市和中山路附近的老店味道比较稳。</p>
+            <p class="food-tip"><b>本地吃法</b>第一次点虾 + 豆腐泡 + 生菜，先喝原汤，再加一勺辣酱。</p>
+          </article>
+
+          <article class="food-card" data-cat="小吃">
+            <figure class="food-media">
+              <img src="images/hailijian.jpg" alt="一盘海蛎煎，旁边配着红色甜辣酱">
+            </figure>
+            <div class="food-head">
+              <span class="no">02</span>
+              <h3>海蛎煎</h3>
+              <span class="food-price">¥15–25</span>
+            </div>
+            <div class="food-tags"><span>鲜甜</span><span>焦香</span><span>地瓜粉</span></div>
+            <p>小粒的海蛎裹上地瓜粉浆，加蛋和蒜苗下锅煎，边缘焦脆，中间是软糯的。厦门做法会加一点酱油，颜色比台湾的蚵仔煎深，海蛎味也更重。</p>
+            <p class="food-tip"><b>本地吃法</b>趁热吃，配甜辣酱。凉了地瓜粉会变硬，口感差很多。</p>
+          </article>
+
+          <article class="food-card" data-cat="小吃">
+            <figure class="food-media">
+              <img src="images/tunsundong.jpg" alt="切成小块的土笋冻，可以看到里面的星虫">
+            </figure>
+            <div class="food-head">
+              <span class="no">03</span>
+              <h3>土笋冻</h3>
+              <span class="food-price">¥10–20</span>
+            </div>
+            <div class="food-tags"><span>清凉</span><span>芥末</span><span>胶质</span></div>
+            <p>原料是海滩里的一种星虫，熬煮后胶质凝固成冻，切块蘸酱油、醋、芥末和蒜蓉吃。名字听着吓人，吃起来是脆的，本身没什么怪味，夏天吃很解腻。</p>
+            <p class="food-tip"><b>本地吃法</b>不敢下口的话先夹一小块，配酸萝卜和芥末一起吃。</p>
+          </article>
+
+          <article class="food-card" data-cat="硬菜">
+            <figure class="food-media">
+              <img src="images/jiangmuda.jpg" alt="一盘色泽油亮的姜母鸭，旁边放着老姜">
+            </figure>
+            <div class="food-head">
+              <span class="no">04</span>
+              <h3>姜母鸭</h3>
+              <span class="food-price">¥45–70</span>
+            </div>
+            <div class="food-tags"><span>姜香</span><span>咸鲜</span><span>砂锅</span></div>
+            <p>老姜切片用麻油煸到焦黄，再下鸭肉和米酒焖。厦门街上有很多专门店，砂锅端上来还在咕嘟。鸭肉焖得烂，姜片也能吃，冬天吃完从胃里暖到手指。</p>
+            <p class="food-tip"><b>本地吃法</b>两个人点半只，加一份青菜，汤汁别浪费，拌饭。</p>
+          </article>
+
+          <article class="food-card" data-cat="甜汤">
+            <figure class="food-media">
+              <img src="images/huashengtang.jpg" alt="一碗乳白色的花生汤，里面是煮软的花生">
+            </figure>
+            <div class="food-head">
+              <span class="no">05</span>
+              <h3>花生汤</h3>
+              <span class="food-price">¥6–12</span>
+            </div>
+            <div class="food-tags"><span>甜</span><span>软糯</span><span>早餐</span></div>
+            <p>花生泡发后煮到入口就化，汤是乳白色的，甜度不低。厦门人拿它配油条或者韭菜盒当早餐，冬天早上喝一碗，整个人都缓过来了。</p>
+            <p class="food-tip"><b>本地吃法</b>怕甜可以让老板少放糖，加一颗蛋更香。</p>
+          </article>
+
+          <article class="food-card" data-cat="小吃">
+            <figure class="food-media">
+              <img src="images/zongzi.jpg" alt="剥开的闽南烧肉粽，糯米里包着卤肉和香菇">
+            </figure>
+            <div class="food-head">
+              <span class="no">06</span>
+              <h3>烧肉粽</h3>
+              <span class="food-price">¥8–15</span>
+            </div>
+            <div class="food-tags"><span>咸香</span><span>糯米</span><span>卤肉</span></div>
+            <p>闽南的肉粽是咸的，糯米先用酱油炒过再包，里面放五花肉、香菇、栗子和咸蛋黄。蒸透以后淋一点甜辣酱和花生酱，一个下去就很顶。</p>
+            <p class="food-tip"><b>本地吃法</b>当午饭吃一个就够，甜辣酱和花生酱都要加。</p>
+          </article>
+
+        </div>
+
+        <!-- 随机推荐 -->
+        <div class="pick">
+          <div class="label-row">
+            <span>不知道吃什么</span>
+            <span>随机推荐</span>
+          </div>
+          <div class="pick-inner">
+            <div class="pick-result" id="pickResult">点右边的按钮，网页从上面六样里随机挑一个，并告诉你理由。</div>
+            <button class="btn-dark" id="pickBtn">帮我选一个 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 做法与叫法 -->
+    <section class="recipe band-dark" data-nav="dark">
+      <div class="pad">
+        <div class="label-row">
+          <span>回家也能做</span>
+          <span>沙茶面 &amp; 几个叫法</span>
+        </div>
+        <div class="recipe-grid">
+          <div class="recipe-col">
+            <h3>在家做一碗沙茶面</h3>
+            <h4>食材</h4>
+            <ul class="ingredients">
+              <li>碱水面 150g</li>
+              <li>沙茶酱 2 勺</li>
+              <li>花生酱 1 勺</li>
+              <li>鲜虾 6 只</li>
+              <li>花蛤 一小把</li>
+              <li>豆腐泡 6 个</li>
+              <li>生菜 几片</li>
+              <li>高汤 500ml</li>
+            </ul>
+            <h4>做法</h4>
+            <ol>
+              <li><div><b>炒酱：</b>锅里放一点油，小火把沙茶酱和花生酱炒香，火大了容易糊。</div></li>
+              <li><div><b>熬汤：</b>倒入高汤煮开，加一点盐和糖调味，汤底就好了。</div></li>
+              <li><div><b>煮面：</b>另起一锅水，碱水面煮两分钟，捞出过一下凉水。</div></li>
+              <li><div><b>下料：</b>虾、花蛤、豆腐泡放进汤里煮熟，最后烫一下生菜。</div></li>
+              <li><div><b>装碗：</b>面和料码进碗里，浇上滚烫的汤底，撒葱花。</div></li>
+            </ol>
+          </div>
+
+          <div class="recipe-col">
+            <h3>菜单上常见的几个词</h3>
+            <dl>
+              <dt>沙茶</dt>
+              <dd>印尼“沙嗲”传进闽南后的叫法。用花生、虾米、辣椒等熬成酱，煮面、炒菜、蘸东西都能用。</dd>
+              <dt>海蛎</dt>
+              <dd>闽南话里的牡蛎。个头小的海蛎味道更鲜，做煎、煮汤、拌面线都合适。</dd>
+              <dt>土笋</dt>
+              <dd>学名可口革囊星虫，长在海边滩涂里。熬煮后汤里的胶质冷藏成冻，就是土笋冻。</dd>
+            </dl>
+            <div class="download-line">
+              <p>把六样美食和推荐吃法整理成了一份清单，去之前可以存手机里。</p>
+              <a class="arrow-link" href="files/xiamen-food-list.txt" download="厦门美食清单.txt"><span>下载美食清单 .txt</span><span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" data-nav="light">
+    <div class="pad">
+      <div class="footer-top">
+        <div class="footer-info">
+          <p>一个关于厦门景点和本地小吃的个人小站。内容来自几次实地旅行和平时记的笔记，图片来自公开旅游网站。</p>
+        </div>
+        <div class="footer-cta">
+          <h3>说说你的厦门计划</h3>
+          <a class="arrow-link" href="guide.html#leave-message"><span>去留言页填写</span><span>→</span></a>
+        </div>
+        <div class="footer-loc">厦门 · 福建</div>
+      </div>
+      <div class="footer-mark">
+        <div class="wordmark" aria-hidden="true">鹭岛</div>
+        <div class="footer-mark-side">
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="attractions.html">景点</a></li>
+            <li><a href="food.html">美食</a></li>
+            <li><a href="guide.html">攻略</a></li>
+          </ul>
+          <p>© 2027 鹭岛漫游</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 鹭岛漫游 · 仅作学习交流</span>
+        <span>HTML + CSS + JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

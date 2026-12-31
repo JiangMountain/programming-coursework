@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鹭岛漫游 · 厦门旅游与美食</title>
+  <meta name="description" content="厦门旅游美食网站：鼓浪屿、环岛路、南普陀、曾厝垵、厦门大学，以及沙茶面、海蛎煎、姜母鸭等本地小吃。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="pad header-inner">
+      <a class="logo" href="index.html">鹭岛<sup>®</sup></a>
+      <div class="header-meta"><span id="navTime">--:--:--</span> 厦门 · 福建</div>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a class="active" href="index.html">首页</a></li>
+          <li class="has-sub">
+            <a href="attractions.html">景点</a>
+            <ul class="submenu">
+              <li><a href="attractions.html#gulangyu">鼓浪屿</a></li>
+              <li><a href="attractions.html#nanputuo">南普陀寺</a></li>
+              <li><a href="attractions.html#huandao">环岛路</a></li>
+              <li><a href="attractions.html#zengcuoan">曾厝垵</a></li>
+              <li><a href="attractions.html#xmu">厦门大学</a></li>
+            </ul>
+          </li>
+          <li><a href="food.html">美食</a></li>
+          <li><a href="guide.html">攻略</a></li>
+        </ul>
+      </nav>
+      <div class="header-end">
+        <a class="header-cta" href="guide.html#leave-message">留言咨询</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">菜单</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 封面 -->
+    <section class="hero" data-nav="dark">
+      <img class="hero-cover" src="images/hero.jpg" alt="黄昏晚霞中的厦门双子塔与海湾">
+    </section>
+
+    <!-- 左右分屏宣言 -->
+    <section class="statement" data-nav="light">
+      <div class="pad statement-copy">
+        <div class="label-row">
+          <span>关于厦门</span>
+          <span>XM · 01</span>
+        </div>
+        <div class="statement-center">
+          <h2>一座适合<br>用脚量的城市。</h2>
+        </div>
+        <p class="statement-note">中山路、八市、鼓浪屿，拐个弯就是海。</p>
+      </div>
+      <figure class="statement-media">
+        <img src="images/zengcuoan.jpg" alt="曾厝垵村口的石牌坊，后面是蓝天和大海">
+      </figure>
+    </section>
+
+    <!-- 深棕简介 + 巨型字标 -->
+    <section class="studio band-dark" data-nav="dark">
+      <div class="pad">
+        <div class="studio-grid">
+          <figure class="studio-media">
+            <img src="images/nanputuo.jpg" alt="南普陀寺大悲殿，红柱飞檐，台阶上有游客">
+          </figure>
+          <div class="studio-text">
+            <div class="label-row">
+              <span>关于这座城市</span>
+              <span>02</span>
+            </div>
+            <p>
+              厦门在福建东南沿海，岛内不大，从北到南坐地铁也就半个多小时。让人记住的是它混在一起的气质：中山路和八市的骑楼底下是菜市场、沙茶面摊和卖馅饼的老铺，拐个弯就是老别墅改的咖啡馆；再走几步，海就出现在马路尽头。
+            </p>
+            <p>
+              我去了几次，每次都把行程排得很松。早上睡到自然醒，去八市吃早饭；下午挑一个地方慢慢逛；晚上沿着海边走一段。这个网站也是按这个节奏做的：景点不多，但每个都写了怎么去、门票多少、大概逛多久；美食只列了六样，都是自己吃过觉得值得推荐的。
+            </p>
+            <a class="arrow-link" href="attractions.html"><span>看看六个景点</span><span>→</span></a>
+          </div>
+        </div>
+        <div class="wordmark" aria-hidden="true">鹭岛<sup>®</sup></div>
+      </div>
+    </section>
+
+    <!-- 精选景点：编号列表 + 悬停预览 -->
+    <section class="index-section" data-nav="light" id="featured">
+      <div class="pad">
+        <div class="label-row">
+          <span>精选景点</span>
+          <span>06 个地方<span class="only-wide"> · 鼠标移上去看照片</span></span>
+        </div>
+        <div class="index-list" id="indexList">
+          <a class="index-row" href="attractions.html#gulangyu" data-img="images/gulangyu.jpg" data-name="鼓浪屿">
+            <span class="index-no">01</span>
+            <span class="index-name">鼓浪屿</span>
+            <span class="index-cat">海岛</span>
+          </a>
+          <a class="index-row" href="attractions.html#nanputuo" data-img="images/nanputuo.jpg" data-name="南普陀寺">
+            <span class="index-no">02</span>
+            <span class="index-name">南普陀寺</span>
+            <span class="index-cat">人文</span>
+          </a>
+          <a class="index-row" href="attractions.html#huandao" data-img="images/huandao.jpg" data-name="环岛路">
+            <span class="index-no">03</span>
+            <span class="index-name">环岛路</span>
+            <span class="index-cat">自然</span>
+          </a>
+          <a class="index-row" href="attractions.html#zengcuoan" data-img="images/zengcuoan.jpg" data-name="曾厝垵">
+            <span class="index-no">04</span>
+            <span class="index-name">曾厝垵</span>
+            <span class="index-cat">人文</span>
+          </a>
+          <a class="index-row" href="attractions.html#xmu" data-img="images/xmu.jpg" data-name="厦门大学">
+            <span class="index-no">05</span>
+            <span class="index-name">厦门大学</span>
+            <span class="index-cat">人文</span>
+          </a>
+          <a class="index-row" href="attractions.html#night" data-img="images/night.jpg" data-name="鹭江夜景">
+            <span class="index-no">06</span>
+            <span class="index-name">鹭江夜景</span>
+            <span class="index-cat">夜景</span>
+          </a>
+          <div class="index-preview" id="indexPreview" aria-hidden="true">
+            <img src="images/gulangyu.jpg" alt="">
+          </div>
+        </div>
+        <div class="index-foot">
+          <a class="arrow-link" href="attractions.html"><span>全部景点与我的行程</span><span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 景点热区（图片热区 usemap / map / area） -->
+    <section class="hotmap" data-nav="light" id="hotmap">
+      <div class="pad">
+        <div class="label-row">
+          <span>点图看景点</span>
+          <span>点一下，打开对应的百度百科</span>
+        </div>
+        <div class="hotmap-frame">
+          <img src="images/spot-map.jpg" usemap="#spotMap" alt="鼓浪屿、南普陀寺、环岛路、曾厝垵、厦门大学、鹭江夜景六联图，点击可查看百度百科" width="1440" height="400">
+          <map name="spotMap">
+            <area shape="rect" coords="0,0,240,400" href="https://baike.baidu.com/item/%E9%BC%93%E6%B5%AA%E5%B1%BF/483700" target="_blank" rel="noopener" alt="鼓浪屿" title="鼓浪屿 · 百度百科">
+            <area shape="rect" coords="240,0,480,400" href="https://baike.baidu.com/item/%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA" target="_blank" rel="noopener" alt="南普陀寺" title="南普陀寺 · 百度百科">
+            <area shape="rect" coords="480,0,720,400" href="https://baike.baidu.com/item/%E5%8E%A6%E9%97%A8%E7%8E%AF%E5%B2%9B%E8%B7%AF" target="_blank" rel="noopener" alt="环岛路" title="环岛路 · 百度百科">
+            <area shape="rect" coords="720,0,960,400" href="https://baike.baidu.com/item/%E6%9B%BE%E5%8E%9D%E5%9E%B5" target="_blank" rel="noopener" alt="曾厝垵" title="曾厝垵 · 百度百科">
+            <area shape="rect" coords="960,0,1200,400" href="https://baike.baidu.com/item/%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6" target="_blank" rel="noopener" alt="厦门大学" title="厦门大学 · 百度百科">
+            <area shape="rect" coords="1200,0,1440,400" href="https://baike.baidu.com/item/%E9%B9%AD%E6%B1%9F" target="_blank" rel="noopener" alt="鹭江夜景" title="鹭江夜景 · 百度百科">
+          </map>
+        </div>
+      </div>
+    </section>
+
+    <!-- 滚动字幕（marquee） -->
+    <marquee class="ticker" behavior="scroll" direction="left" scrollamount="5" scrolldelay="60">
+      鹭岛漫游 · 鼓浪屿 · 南普陀寺 · 环岛路 · 曾厝垵 · 厦门大学 · 鹭江夜景 · 沙茶面 · 海蛎煎 · 姜母鸭 · 除夕来厦门走一走
+    </marquee>
+
+    <!-- 轮播 -->
+    <section class="gallery" data-nav="light">
+      <div class="pad label-row">
+        <span>厦门的三种样子</span>
+        <span>白天 · 傍晚 · 入夜</span>
+      </div>
+      <div class="carousel" id="carousel">
+        <div class="slides">
+          <div class="slide active" style="background-image:url('images/gulangyu.jpg')">
+            <div class="pad slide-caption">
+              <span class="slide-no">01 / 03</span>
+              <h3>鼓浪屿 · 红瓦和海上城市</h3>
+              <p>从日光岩往下看，红瓦老别墅后面就是鹭江对岸的高楼。</p>
+            </div>
+          </div>
+          <div class="slide" style="background-image:url('images/huandao.jpg')">
+            <div class="pad slide-caption">
+              <span class="slide-no">02 / 03</span>
+              <h3>环岛路 · 一条修在海边的路</h3>
+              <p>红色骑行道贴着沙滩，从演武大桥骑到音乐广场大概四十分钟。</p>
+            </div>
+          </div>
+          <div class="slide" style="background-image:url('images/night.jpg')">
+            <div class="pad slide-caption">
+              <span class="slide-no">03 / 03</span>
+              <h3>鹭江夜色 · 双子塔亮灯以后</h3>
+              <p>晚上八点以后去演武大桥观景台，风很大，记得带件外套。</p>
+            </div>
+          </div>
+        </div>
+        <div class="car-controls">
+          <div class="dots" id="carDots"></div>
+          <div class="car-arrows">
+            <button class="car-btn" id="carPrev" aria-label="上一张">←</button>
+            <button class="car-btn" id="carNext" aria-label="下一张">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 厦门影音（embed 视频 + 音频） -->
+    <section class="media-section" data-nav="light">
+      <div class="pad">
+        <div class="label-row">
+          <span>厦门影音</span>
+          <span>一小段短片 · 一段海浪声</span>
+        </div>
+        <div class="media-grid">
+          <div class="media-block">
+            <embed class="media-video" src="files/xiamen-tour.webm" type="video/webm" autostart="false" loop="true" controls="true">
+            <p class="media-cap">六张照片拼成的小短片，9 秒，点播放就能看。</p>
+          </div>
+          <div class="media-block media-audio">
+            <h3>海边的环境音</h3>
+            <p>自己合成的一段海浪声，12 秒循环。配着左边的照片听。</p>
+            <embed id="waveAudio" src="files/xiamen-waves.wav" type="audio/wav" autostart="false" loop="true" hidden="true">
+            <button class="btn-line" type="button" id="waveToggle">▶ 播放海浪声</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 实时时钟与倒计时 -->
+    <section class="live band-dark" data-nav="dark">
+      <div class="pad">
+        <div class="label-row">
+          <span>现在几点</span>
+          <span>系统时间 · 每秒刷新</span>
+        </div>
+        <div class="live-grid">
+          <div class="live-clock">
+            <div class="live-time" id="clockText">正在读取时间…</div>
+            <p class="live-sub" id="clockWeek">—</p>
+          </div>
+          <div class="live-count">
+            <p class="live-label">距离 2027 年除夕还有</p>
+            <div class="count-row" id="countdown">
+              <div class="count-cell"><strong id="cdDay">0</strong><span>天</span></div>
+              <div class="count-cell"><strong id="cdHour">00</strong><span>时</span></div>
+              <div class="count-cell"><strong id="cdMin">00</strong><span>分</span></div>
+              <div class="count-cell"><strong id="cdSec">00</strong><span>秒</span></div>
+            </div>
+            <p class="live-sub" id="countTip">除夕是腊月二十九，过年打算来厦门的话，现在订票还来得及。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer" data-nav="light">
+    <div class="pad">
+      <div class="footer-top">
+        <div class="footer-info">
+          <p>一个关于厦门景点和本地小吃的个人小站。内容来自几次实地旅行和平时记的笔记，图片来自公开旅游网站。</p>
+        </div>
+        <div class="footer-cta">
+          <h3>说说你的厦门计划</h3>
+          <a class="arrow-link" href="guide.html#leave-message"><span>去留言页填写</span><span>→</span></a>
+        </div>
+        <div class="footer-loc">厦门 · 福建</div>
+      </div>
+      <div class="footer-mark">
+        <div class="wordmark" aria-hidden="true">鹭岛</div>
+        <div class="footer-mark-side">
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="attractions.html">景点</a></li>
+            <li><a href="food.html">美食</a></li>
+            <li><a href="guide.html">攻略</a></li>
+          </ul>
+          <p>© 2027 鹭岛漫游</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 鹭岛漫游 · 仅作学习交流</span>
+        <span>HTML + CSS + JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

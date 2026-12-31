@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>JS事件</title>
+</head>
+<body onload="alert('欢迎学习JS事件！')">
+
+    <form action="#" onsubmit="return checkName()">
+        学号：<input type="text" id="sid" onkeypress="return checkNum(event)"><br><br>
+        
+        姓名：<input type="text" id="sname"><br><br>
+        <button type="submit">提交</button>
+    </form>
+
+    <br>
+    <p onclick="alert('鼠标单击事件触发')" style="cursor:pointer">测试鼠标单击</p>
+
+    <script>
+        function checkNum(e) {
+            var key = e.keyCode || e.which;
+            if (key == 13) {
+                alert("输入的学号是：" + document.getElementById('sid').value);
+                return false; 
+            }
+            if (key < 48 || key > 57) {
+                return false;
+            }
+        }
+
+        function checkName() {
+            var nameVal = document.getElementById('sname').value;
+            if (nameVal.trim() == "") {
+                alert("姓名不能为空");
+                return false; 
+            }
+            return true; 
+        }
+    </script>
+</body>
+</html>

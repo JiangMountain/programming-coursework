@@ -1,0 +1,131 @@
+/* 1. 清除默认样式 & 修复宽度计算问题 */
+* { 
+    margin: 0; 
+    padding: 0; 
+    list-style: none; 
+    text-decoration: none; 
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: #f5f6f8; 
+}
+
+#container {
+    width: 1000px;
+    margin: 20px auto; 
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+/* ==================== 2. 三行框架 ==================== */
+#header { 
+    background: #2c3e50; 
+    padding: 0; 
+    /* 上下留白交给标题行高，标题在蓝条里正好垂直居中 */
+    /* 修复点1：给头部加上层级，防止下拉菜单被下面内容挡住 */
+    position: relative; 
+    z-index: 100; 
+}
+#header h2 { color: #fff; margin-bottom: 0; line-height: 56px; padding-left: 20px; }
+
+#footer { 
+    background: #2c3e50; 
+    color: #fff; 
+    text-align: center; 
+    padding: 0 15px; 
+    line-height: 56px;   /* 与顶部蓝条等高，文字同样垂直居中 */
+    clear: both; 
+}
+
+/* ==================== 3. 三列布局 ==================== */
+#main { overflow: hidden; }
+
+#left, #right { 
+    float: left; 
+    width: 20%; 
+    height: 400px; 
+    background: #ecf0f1; 
+    padding: 20px; 
+}
+#center { 
+    float: left; 
+    width: 60%; 
+    height: 400px; 
+    padding: 20px; 
+}
+
+#left p, #right p {
+    margin-top: 10px;
+    color: #555;
+}
+
+/* ==================== 4. 图文混排 ==================== */
+#center img { 
+    float: left; 
+    margin-right: 15px; 
+    margin-bottom: 10px;
+    /* 给图片定个大小，防止你的本地图片太大把排版撑破 */
+    width: 150px; 
+    height: auto;
+}
+#center p { 
+    line-height: 1.8; 
+    text-indent: 2em; 
+}
+
+/* ==================== 5. 导航菜单 ==================== */
+/* 一级菜单 */
+.nav { 
+    background: #34495e;   /* 导航条拉宽铺满整行，盖住两侧空白 */
+}
+.nav::after { 
+    content: ""; 
+    display: block; 
+    clear: both;           /* 撑开导航条，让它单独占一行，正文不再被压住 */
+}
+.nav > li { 
+    float: left; 
+    position: relative; 
+}
+.nav > li > a { 
+    display: block; 
+    padding: 10px 20px; 
+    background: #34495e; 
+    color: #fff; 
+}
+.nav > li > a:hover { background: #1abc9c; } 
+
+/* 二级菜单（下拉菜单） */
+.sub {
+    /* 修复点2：确保绝对定位生效 */
+    position: absolute !important; 
+    top: 100%;
+    left: 0;
+    /* 修复点3：确保默认是隐藏的 */
+    display: none !important; 
+    white-space: nowrap; 
+    background: #ecf0f1;
+    
+    /* 加个阴影和边框，让它弹出来的时候能清清楚楚看到 */
+    border: 1px solid #bdc3c7;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+.sub li a { 
+    display: block; 
+    padding: 10px 20px; 
+    color: #333; 
+    border-bottom: 1px solid #bdc3c7;
+}
+.sub li a:hover { 
+    background: #1abc9c; 
+    color: #fff; 
+}
+
+/* 核心：鼠标悬停显示 */
+.nav > li:hover .sub { 
+    /* 修复点4：强制显示为块级元素 */
+    display: block !important; 
+}
