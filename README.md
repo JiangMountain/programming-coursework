@@ -19,7 +19,7 @@
 
 - **[`03_Web_Frontend/05_Travel_Site_Project`](./03_Web_Frontend/05_Travel_Site_Project/)** — 「鹭岛漫游」多页面静态站点，原生 HTML + CSS + JS 手写，含响应式导航、滚动动效、表单校验。
 - **[`06_Python_Flask_Project/personal_ledger`](./06_Python_Flask_Project/personal_ledger/)** — Flask 记账本，含数据校验、增删改查、月度统计、类别占比图表、预算超支提醒与 CSV 导出，数据以 JSON 原子写入本机。
-- **[`07_Python_Practice/05_Mini_Projects`](./07_Python_Practice/05_Mini_Projects/)** — 命令行记账工具与 Playwright / Selenium 浏览器自动化脚本。
+- **[`07_Python_Practice/05_Mini_Projects`](./07_Python_Practice/05_Mini_Projects/)** — 命令行记账工具与 Selenium 浏览器自动化脚本。
 
 ## 使用
 
