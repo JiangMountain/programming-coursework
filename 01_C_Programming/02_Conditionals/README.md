@@ -16,4 +16,3 @@ if / else if 多分支、逻辑与关系运算符、switch-case 与 break、嵌�
 - `10_tiered_electricity_bill.c`
 - `11_calculator_switch.c`
 - `12_grade_switch.c`
-- `README.md`

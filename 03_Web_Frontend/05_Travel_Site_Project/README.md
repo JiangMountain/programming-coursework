@@ -4,9 +4,9 @@
 
 ## 文件
 
-- `README.md`
 - `attractions.html`
 - `css/style.css`
+- `files/xiamen-food-list.txt`
 - `food.html`
 - `guide.html`
 - `index.html`

@@ -1,0 +1,19 @@
+{
+  "_说明_1": "复制本文件为 xuexitong_config.json 后按需修改（不要把含隐私的副本公开上传）。",
+  "_说明_2": "若使用 --cdp 连接已打开的 Edge，可不填 start_url；否则请填可访问的学习通起始地址。",
+  "_说明_3": "field_selector：F12 选中编辑区（你提供的为 contenteditable body），可用：body[contenteditable=\"true\"]",
+  "_说明_iframe": "iframe_id：如 UEditor 的正文 iframe id=ueditor_0；脚本先进入该 iframe 再找 field_selector（等价 Selenium switch_to.frame）。填写后脚本会回到主文档再找提交按钮（等价 default_content）。",
+  "_说明_cdp": "先关闭所有 Edge，再在 cmd 运行：\"%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe\" --remote-debugging-port=9222  登录进报告页后执行：python fill_xuexitong_edge.py --cdp http://127.0.0.1:9222",
+
+  "start_url": "https://passport2.chaoxing.com/",
+  "iframe_id": "ueditor_0",
+  "field_selector": "body[contenteditable=\"true\"]",
+  "include_frames": false,
+  "only_visible": true,
+  "max_fields": 30,
+  "wait_after_enter_ms": 1500,
+  "submit": {
+    "mode": "none",
+    "global_selector": "button:has-text(\"提交\")"
+  }
+}

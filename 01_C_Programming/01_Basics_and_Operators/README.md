@@ -9,4 +9,3 @@
 - `03_ascii_case_conversion.c`
 - `04_loan_repayment_months.c`
 - `05_caesar_shift_string.c`
-- `README.md`

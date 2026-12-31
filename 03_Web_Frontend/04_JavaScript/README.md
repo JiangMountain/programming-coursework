@@ -8,4 +8,3 @@
 - `02_form_validation/reg.js`
 - `02_form_validation/web.html`
 - `03_digital_clock/index.html`
-- `README.md`

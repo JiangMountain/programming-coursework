@@ -4,5 +4,4 @@ Scanner 输入、print / println / printf 三种输出、printf 对齐、条件�
 
 ## 文件
 
-- `README.md`
 - `StudentGradeSystem.java`

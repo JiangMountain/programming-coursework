@@ -14,4 +14,3 @@
 - `08_perfect_numbers.c`
 - `09_uppercase_to_lowercase.c`
 - `10_bubble_sort_function.c`
-- `README.md`

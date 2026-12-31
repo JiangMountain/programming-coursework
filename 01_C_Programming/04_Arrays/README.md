@@ -13,4 +13,3 @@
 - `07_symmetric_matrix.c`
 - `08_matrix_diagonal_sum.c`
 - `09_matrix_transpose.c`
-- `README.md`

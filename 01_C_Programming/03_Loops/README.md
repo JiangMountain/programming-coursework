@@ -14,4 +14,3 @@ for / while / do-while、continue 与 break、循环嵌套、递推与迭代、�
 - `08_smallest_n_accumulation.c`
 - `09_continue_multiples.c`
 - `10_odd_even_series_sum.c`
-- `README.md`

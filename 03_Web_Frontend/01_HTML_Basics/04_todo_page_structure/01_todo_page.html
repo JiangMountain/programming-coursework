@@ -1,0 +1,129 @@
+<!DOCTYPE html> <!-- 声明当前文档是 HTML5 标准 -->
+<html lang="en"> <!-- 根标签，指定页面主语言为英语 -->
+<head> <!-- 头部区域：存放元数据、标题和样式 -->
+    <meta charset="UTF-8"> <!-- 使用 UTF-8 字符编码，支持中文显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 移动端适配：视口宽度等于设备宽度 -->
+    <title>Document</title> <!-- 浏览器标签页标题 -->
+</head>
+<body> <!-- 网页主体：用户可见的内容 -->
+    <div class="todo-app"> <!-- 应用的主外壳容器 -->
+        <div class="title">my todo app</div> <!-- 居中的大标题 -->
+
+        <div class="todo-from"> <!-- 输入表单的包装容器 -->
+            <input class="todo-input" type="text" placeholder="add a todo" /> <!-- 文本输入框 -->
+            <div class="todo-button">add todo</div> <!-- 模拟“添加”功能的按钮 -->
+        </div>
+
+        <div class="item complete"> <!-- 任务条目：complete 类表示已完成状态 -->
+            <div> <!-- 包裹复选框和名称的左侧容器 -->
+            <!-- 空白的正方形 -->
+            <input type="checkbox" /> <!-- 复选框勾选框 -->
+            <span class="name">eat</span> <!-- 任务名称 -->
+            </div>
+
+            <div class="del">del</div> <!-- 删除操作按钮 -->
+        </div>
+
+        <div class="item"> <!-- 未完成的任务条目 1 -->
+            <div> <!-- 左侧内容区 -->
+            <!-- 空白的正方形 -->
+            <input type="checkbox" /> <!-- 勾选框 -->
+            <span class="name">eat</span> <!-- 任务名 -->
+            </div>
+
+            <div class="del">del</div> <!-- 删除按钮 -->
+        </div>
+        <div class="item"> <!-- 未完成的任务条目 2 -->
+            <div> <!-- 左侧内容区 -->
+            <!-- 空白的正方形 -->
+            <input type="checkbox" /> <!-- 勾选框 -->
+            <span class="name">eat</span> <!-- 任务名 -->
+            </div>
+
+            <div class="del">del</div> <!-- 删除按钮 -->
+        </div>
+    </div>
+   <style> /* <!-- CSS 样式部分 --> */
+    .complete{ /* 定义已完成任务的样式 */
+        /* 给所有文字删除线 */
+       text-decoration: line-through; 
+         /* 透明度：让颜色变淡 */
+    opacity: 0.4;
+    }
+    .del{ /* 定义删除文字的样式 */
+        color: red; /* 设为红色 */
+    }
+    .item{ /* 每一行待办事项的样式 */
+        display: flex; /* 开启弹性布局 */
+
+        align-items: center; /* 垂直居中对齐 */
+        /* 让item里的元素两端对齐，中间平分空间 */
+        justify-content: space-between;
+
+        box-sizing: border-box; /* 宽度包含内边距 */
+        width: 80%; /* 占据父容器 80% 宽度 */
+        height: 50px; /* 固定高度 */
+        margin: 8px auto; /* 上下间距 8px，左右自动居中 */
+        padding: 16px; /* 内部留白 */
+        border-radius: 20px; /* 圆角边框 */
+        box-shadow: rgba(149,157,165,0.2) 0px 8px 20px; /* 添加浅色阴影 */
+    }
+    .todo-button{ /* 添加按钮样式 */
+        width: 100px; /* 宽度 */
+        height: 52px; /* 高度 */
+        border-radius: 0 20px 20px 0; /* 右侧圆角 */
+        line-height: 52px; /* 让文字垂直居中 */
+        text-align: center; /* 文字水平居中 */
+        background: linear-gradient( /* 按钮背景渐变色 */
+            to right,
+            rgb(113,65,168),
+            rgba(44,114,251,1)
+        );
+        cursor: pointer; /* 鼠标移上去变小手状 */
+        user-select: none; /* 防止双击选中文字 */
+        color: #ffff /* 按钮文字为白色 */
+
+    }
+     .todo-input{ /* 输入框样式 */
+        box-sizing: border-box; /* 宽度包含边距 */
+        margin-bottom: 20px; /* 底部外边距 */
+        padding-left: 15px; /* 输入光标左侧留白 */
+        border: 1px solid #dfe1e5; /* 细灰色边框 */
+        /* 让输入框鼠标点击是外边框不会呈黑色 */
+        outline: none;
+        width: 60%; /* 宽度 */
+        height: 50px; /* 高度 */
+        border-radius: 20px 0 0 20px; /* 左侧圆角 */
+        }
+    .todo-from{  /* 输入表单容器样式 */
+        /* 让输入框和右侧按钮同行排列，否则todo按钮在下方 */
+        display: flex;
+        margin-top: 20px; /* 顶部间距 */
+        margin-left: 30px; /* 左侧偏移 */
+     }
+     body { /* 页面背景样式 */
+        background:linear-gradient( /* 页面背景渐变色 */
+            to right,
+            rgb(113,65,168),
+            rgba(44,114,251,1)
+        );
+     }
+     .todo-app{ /* 主应用容器样式 */
+        width: 98%; /* 宽度 */
+        height: 500px; /* 高度 */       
+        padding-top: 30px; /* 内部顶部间距 */
+        box-sizing: border-box; /* 尺寸计算规则 */
+        background-color: #ffff; /* 背景白色 */
+        border-radius: 5px; /* 整体微圆角 */
+        margin-top: 40px; /* 距离顶部距离 */
+        margin-left: 1%; /* 左右留间隙实现居中感 */
+        
+     }
+    .title{ /* 标题样式 */
+        font-size: 30px; /* 字体大小 */
+        font-weight: 700; /* 字体加粗 */
+        text-align: center; /* 居中 */
+    }
+   </style>
+</body>
+</html>

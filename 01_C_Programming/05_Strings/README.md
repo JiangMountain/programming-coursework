@@ -9,4 +9,3 @@
 - `03_reverse_string.c`
 - `04_compare_strings.c`
 - `05_palindrome.c`
-- `README.md`

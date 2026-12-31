@@ -6,4 +6,3 @@
 
 - `01_zelda_layout/index.html`
 - `01_zelda_layout/style.css`
-- `README.md`

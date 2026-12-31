@@ -4,6 +4,5 @@ Windows API CreateProcess 创建子进程，WaitForSingleObject 等待子进程�
 
 ## 文件
 
-- `README.md`
 - `child.cpp`
 - `parent.cpp`

@@ -5,4 +5,4 @@ CREATE / ALTER / DROP DATABASE，字符集与排序规则，CREATE TABLE、主�
 ## 文件
 
 - `01_create_database_and_tables.sql`
-- `README.md`
+- `02_student_table.sql`
